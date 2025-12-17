@@ -1,0 +1,35 @@
+# Binaries
+ssv-validators
+ssv-validators.exe
+
+# Output files
+ssv_validators.csv
+*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# Debug
+__debug_bin*
